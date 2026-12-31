@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.usepostlane/postlane",
+  "title": "Postlane",
+  "description": "Print and mail physical US letters via USPS First-Class or Certified Mail. No account or API key.",
+  "version": "1.4.0",
+  "websiteUrl": "https://usepostlane.com",
+  "repository": {
+    "url": "https://github.com/tameravci/postlane-mcp",
+    "source": "github",
+    "id": "1519119998"
+  },
+  "icons": [{ "src": "https://usepostlane.com/brand/icon-512.png", "mimeType": "image/png" }],
+  "remotes": [{ "type": "streamable-http", "url": "https://usepostlane.com/mcp" }]
+}
